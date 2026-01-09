@@ -1,0 +1,4 @@
+Flask==3.0.3
+fastapi==0.110.1
+uvicorn[standard]==0.29.0
+pymongo==4.7.2
